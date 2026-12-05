@@ -1,0 +1,43 @@
+import { Meta, ColorPalette, ColorItem } from '@storybook/blocks'
+
+<Meta title="Foundations/Colors" />
+
+# Colors
+
+컴포넌트는 아래의 **의미 기반 토큰**만 사용합니다. 값은 `src/styles/tokens.css`에 정의되어 있으며,
+툴바에서 테마를 바꾸면 다크 모드 값이 적용됩니다. 브랜드가 확정되면 그 파일의 값만 교체하세요.
+
+Tailwind 클래스 예: `bg-primary`, `text-primary-foreground`, `border-border`, `text-muted-foreground`
+
+<ColorPalette>
+  <ColorItem
+    title="Base"
+    subtitle="background · surface · muted · border"
+    colors={{
+      background: 'var(--background)',
+      surface: 'var(--surface)',
+      muted: 'var(--muted)',
+      border: 'var(--border)',
+    }}
+  />
+  <ColorItem
+    title="Text"
+    subtitle="foreground · muted-foreground"
+    colors={{ foreground: 'var(--foreground)', 'muted-foreground': 'var(--muted-foreground)' }}
+  />
+  <ColorItem
+    title="Primary"
+    subtitle="primary · primary-foreground · ring"
+    colors={{ primary: 'var(--primary)', 'primary-foreground': 'var(--primary-foreground)', ring: 'var(--ring)' }}
+  />
+  <ColorItem
+    title="Secondary"
+    subtitle="secondary · secondary-foreground"
+    colors={{ secondary: 'var(--secondary)', 'secondary-foreground': 'var(--secondary-foreground)' }}
+  />
+  <ColorItem
+    title="Status"
+    subtitle="success · warning · danger"
+    colors={{ success: 'var(--success)', warning: 'var(--warning)', danger: 'var(--danger)' }}
+  />
+</ColorPalette>

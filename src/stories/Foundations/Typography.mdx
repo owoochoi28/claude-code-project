@@ -1,0 +1,21 @@
+import { Meta, Typeset } from '@storybook/blocks'
+
+<Meta title="Foundations/Typography" />
+
+# Typography
+
+기본 폰트는 `--font-sans` 토큰(시스템 폰트 + 한글 fallback)입니다. 크기는 Tailwind 기본 스케일(`text-xs` ~ `text-3xl`)을 사용합니다.
+
+<Typeset
+  fontFamily="var(--font-sans)"
+  fontSizes={[12, 14, 16, 18, 20, 24, 30]}
+  fontWeight={400}
+  sampleText="다람쥐 헌 쳇바퀴에 타고파 — The quick brown fox"
+/>
+
+<Typeset
+  fontFamily="var(--font-sans)"
+  fontSizes={[18, 24, 30]}
+  fontWeight={600}
+  sampleText="제목 스타일 Heading"
+/>
